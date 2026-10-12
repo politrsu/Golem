@@ -21,3 +21,16 @@ Reconcile the complete stable-ID set and category counts with the official docum
 The bundled renderer checks that a substantive role and evidence URL are present; this does not prove the claim. Upstream review owns factual verification, document scope, completeness, and currency. The renderer does not browse or send messages.
 
 For recovery of an existing reviewed DOCX, use the source/hash-bound manifest procedure in [architecture.md](architecture.md#document-enrichment-and-recovery). Keep compact-list review separate from full grounds translation.
+
+## Russian capitalization
+
+Apply these rules to alerts and every Russian list/document field: headings, names, positions, countries, identifying information and grounds. Include them in both the main translation prompt and any separate role-research prompt.
+
+- Capitalize surnames, given names, patronymics and initials: Иван Иванович Иванов, И. И. Иванов. Preserve established spelling of compound names and lowercase name particles.
+- Use official Russian capitalization for organizations, brands and places. Capitalize the first word and internal proper names of multiword organization names; do not capitalize every generic word. Check names inside quotation marks and inside positions and grounds, not only the record heading.
+- Preserve established uppercase initialisms and abbreviated legal forms: ЕС, РФ, США, СССР, ООН, ПАО, ООО, АО, ОАО, ЗАО, ФГУП, НИИ, НПО, ИНН, ОГРН; preserve IMO, OFAC, JSC, LLC, PJSC where used. An abbreviation inside a compound name must also retain its case.
+- Preserve official mixed case and established word abbreviations, for example СПб. Do not assume every short word is an acronym or uppercase a whole organization name. Prefer original Russian spelling supplied by the source; do not invent a brand spelling, expand abbreviations or alter legal forms to fix case.
+- Keep generic positions and descriptions lowercase within sentences. Never apply `lower()`, `capitalize()` or `title()` to entire names, titles, positions or paragraphs. Keep verbatim source evidence, source-owned fields, URLs, identifiers, dates and numbers unchanged.
+- Before declaring a translation verified, review every occurrence of names and abbreviations in all Russian output fields, including `title_ru`, `document_title_ru`, `name_ru`, `position_ru`, `country_ru`, `details_ru` and `legal_effect_ru` when present. Correct case without changing facts, wording, record order or completeness. Preserve reviewed strings during rendering.
+
+Successful rendering alone does not verify spelling. Adding these instructions does not review existing cached translations or previously generated files; reassess them before treating their capitalization as verified.
