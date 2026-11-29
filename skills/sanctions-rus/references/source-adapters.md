@@ -47,3 +47,15 @@ The MOF financial-list CSV can appear with the next UTC day's filename before th
 ## Regression and collection boundaries
 
 Keep existing Australia and Canada adapters and required-source coverage in regression checks when changing shared parsing. Bound each network request and collector run; retry a transient transport failure only within the configured finite budget. Unknown legal grammar is a semantic failure, not a reason for repeated blind fetching. A notification-free shadow cycle must establish semantic coverage for every configured jurisdiction before checkpoint migration; fetch success alone is insufficient. Do not publish a historical backlog as a test.
+
+## Changes to supported parsing
+
+For OFAC, allow spaces inside a passport identifier when that is the complete official identifier. An IMO company number identifies an entity; it does not turn the entity into a vessel. Identical SDN/SSI repetitions may be consolidated only when identity, category, and the complete before/after text agree. Conflicting duplicates stay unresolved. Read related licences and FAQs independently; the current FAQ text must not be substituted for an unavailable historical revision.
+
+For SECO/Fedlex, distinguish the amendment date, each target modification date, and the programme metadata date. Reconcile a disputed delta against the complete historical act and annex version, retaining hashes, target IDs and operation/date matches. A newer complete list cannot reconstruct an older delta. Multi-part deltas require matching dates, disjoint IDs within each annex, complete annex scope, and same-version full-list checks. Preserve vessel IMO checksum validation regardless of the capitalization of its label. A reviewed exact-version reconciliation does not establish a complete historical version chain.
+
+Apply language-independent discovery to an official index already scoped to the relevant legal programme. German and Japanese act titles must not be discarded because they lack English sanctions keywords. This admits the full document to parsing and never makes the index entry publishable.
+
+An alternative original language is deployment policy. When Japanese originals are expressly authorized, accept only a verified official source and supported parser with complete source bindings, label the source language accurately, and translate directly to Russian. Preserve the alert acknowledgement gate before translation and the document acknowledgement gate afterward. A language exception does not release historical publication holds.
+
+A reviewed mixed Fedlex act may require more than one official language: clauses marked as changing only the French text require the French original. Bind every operative article, inline annex, referenced full appendix and distinct commencement rule. An exact reviewed profile must reject changed body bytes, changed dates, an extra or missing annex, and changed language-specific corrections. It does not enable arbitrary mixed acts.

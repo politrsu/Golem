@@ -9,6 +9,8 @@ Use this skill to configure, audit, or run Russia-related sanctions monitoring, 
 
 This package provides instructions, onboarding, basic event/URL validation, and a DOCX renderer. The collector, source adapters, transactional outboxes, admission controller, and scheduler are deployment responsibilities; the reference requirements below do not mean those components are bundled or their live behavior has been verified here.
 
+Read [completeness and recovery](references/completeness-recovery.md) when repairing missing sources, retry loops, historical queues, or language gates.
+
 ## Operating contract
 
 1. For the seven-jurisdiction profile (US, EU, UK, CH, CA, AU, JP), run a full official-source cycle every 10 minutes. Check every configured required source in each calendar slot; partial retries do not replace the full cycle. Preserve an explicitly different user scope or cadence. Require at least one direct official source per jurisdiction; never let search results mask its failure.
